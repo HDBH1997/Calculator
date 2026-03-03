@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    
+    int m,n;
+    cout<< "Please Enter Two number ";
+    cin>>m;
+    cin>>n;
+    cout<<"/n MATHEMATICAL OPERATIONS:/n";
+    cout<<"Sum="<<m+n<<endl;
+    cout<<"Difference ="<<m-n<<endl;
+    cout<<"Product  ="<<m*n<<endl;
+    cout<<"quetiont ="<<m/n<<endl;
+    cout<<"Remindet= "<<m%n<<endl;
+    return 0;}
